@@ -14,3 +14,16 @@ Scene.jpg filter=lfs diff=lfs merge=lfs -text
 Shizuha.jpg filter=lfs diff=lfs merge=lfs -text
 Starry_Sky.jpg filter=lfs diff=lfs merge=lfs -text
 Night_Window.gif filter=lfs diff=lfs merge=lfs -text
+Firewatch.jpg filter=lfs diff=lfs merge=lfs -text
+Huong_River.jpg filter=lfs diff=lfs merge=lfs -text
+Neri.mp4 filter=lfs diff=lfs merge=lfs -text
+Sunset_Countryside.jpg filter=lfs diff=lfs merge=lfs -text
+Sunset_Lake.jpg filter=lfs diff=lfs merge=lfs -text
+Vung_Tau_Sunset.png filter=lfs diff=lfs merge=lfs -text
+Waterfall.jpg filter=lfs diff=lfs merge=lfs -text
+Autumn.jpg filter=lfs diff=lfs merge=lfs -text
+Kal_tsit.png filter=lfs diff=lfs merge=lfs -text
+Neri.jpg filter=lfs diff=lfs merge=lfs -text
+Noir.jpg filter=lfs diff=lfs merge=lfs -text
+Noir.mp4 filter=lfs diff=lfs merge=lfs -text
+Sunset_Beach.jpg filter=lfs diff=lfs merge=lfs -text
